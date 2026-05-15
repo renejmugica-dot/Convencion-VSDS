@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Registro - Facultad Julio Trigo López</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "tertiary": "#00193d",
+                      "on-tertiary-container": "#5d95f6",
+                      "inverse-surface": "#2d3133",
+                      "on-primary-fixed": "#001b3f",
+                      "surface-container-high": "#e6e8ea",
+                      "on-primary-fixed-variant": "#24467c",
+                      "primary": "#00193c",
+                      "on-tertiary-fixed-variant": "#004491",
+                      "primary-fixed": "#d7e2ff",
+                      "surface-variant": "#e0e3e5",
+                      "on-secondary": "#ffffff",
+                      "primary-container": "#002d62",
+                      "surface-dim": "#d8dadc",
+                      "surface-tint": "#3e5e95",
+                      "error": "#ba1a1a",
+                      "tertiary-container": "#002d63",
+                      "on-surface": "#191c1e",
+                      "surface": "#f7f9fb",
+                      "error-container": "#ffdad6",
+                      "on-primary": "#ffffff",
+                      "secondary-fixed": "#ffdea5",
+                      "tertiary-fixed": "#d7e2ff",
+                      "secondary": "#775a19",
+                      "secondary-fixed-dim": "#e9c176",
+                      "outline": "#747781",
+                      "on-tertiary-fixed": "#001a40",
+                      "tertiary-fixed-dim": "#acc7ff",
+                      "background": "#f7f9fb",
+                      "on-primary-container": "#7796d1",
+                      "surface-container-highest": "#e0e3e5",
+                      "on-error-container": "#93000a",
+                      "inverse-primary": "#abc7ff",
+                      "surface-bright": "#f7f9fb",
+                      "inverse-on-surface": "#eff1f3",
+                      "on-error": "#ffffff",
+                      "primary-fixed-dim": "#abc7ff",
+                      "on-secondary-fixed": "#261900",
+                      "surface-container-low": "#f2f4f6",
+                      "on-surface-variant": "#43474f",
+                      "on-tertiary": "#ffffff",
+                      "outline-variant": "#c4c6d1",
+                      "surface-container-lowest": "#ffffff",
+                      "on-background": "#191c1e",
+                      "on-secondary-container": "#785a1a",
+                      "on-secondary-fixed-variant": "#5d4201",
+                      "secondary-container": "#fed488",
+                      "surface-container": "#eceef0"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "margin-mobile": "16px",
+                      "gutter": "24px",
+                      "margin-desktop": "64px",
+                      "container-max": "1200px",
+                      "unit": "4px"
+              },
+              "fontFamily": {
+                      "display-lg": ["Inter"],
+                      "title-md": ["Inter"],
+                      "label-md": ["Inter"],
+                      "body-lg": ["Inter"],
+                      "headline-lg-mobile": ["Inter"],
+                      "body-md": ["Inter"],
+                      "headline-lg": ["Inter"],
+                      "label-sm": ["Inter"]
+              },
+              "fontSize": {
+                      "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "title-md": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                      "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                      "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                      "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "600"}]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .form-input-focus:focus {
+            outline: none;
+            border-color: #00193c;
+            box-shadow: 0 0 0 2px rgba(0, 25, 60, 0.1);
+        }
+    </style>
+</head>
+<body>
+<nav style="background:#0f172a;padding:15px;">
+  <a href="index.html" style="color:white;margin-right:20px;">Inicio</a>
+  <a href="registro.html" style="color:white;margin-right:20px;">Registro</a>
+  <a href="foro.html" style="color:white;margin-right:20px;">Foro</a>
+  <a href="trabajos.html" style="color:white;">Trabajos</a>
+</nav>
+<body class="bg-surface text-on-surface font-body-md selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/90 dark:bg-surface-dim/90 backdrop-blur-md border-b border-outline-variant dark:border-outline shadow-sm">
+<div class="flex justify-between items-center h-20 px-margin-desktop max-w-container-max mx-auto">
+<div class="font-display-lg text-display-lg font-bold text-primary dark:text-primary-fixed flex items-center gap-2">
+<span class="material-symbols-outlined text-4xl" data-icon="account_balance">account_balance</span>
+<span>Facultad Julio Trigo López</span>
+</div>
+<div class="hidden lg:flex items-center space-x-8">
+<a class="font-title-md text-title-md text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors cursor-pointer active:scale-95 duration-200" href="#">Inicio</a>
+<a class="font-title-md text-title-md text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors cursor-pointer active:scale-95 duration-200" href="#">Ponentes</a>
+<a class="font-title-md text-title-md text-primary dark:text-primary-fixed border-b-2 border-secondary font-semibold cursor-pointer active:scale-95 duration-200" href="#">Registro</a>
+<a class="font-title-md text-title-md text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors cursor-pointer active:scale-95 duration-200" href="#">Envios</a>
+<a class="font-title-md text-title-md text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors cursor-pointer active:scale-95 duration-200" href="#">Foro</a>
+</div>
+<button class="bg-secondary text-on-secondary px-6 py-2.5 rounded-lg font-label-md text-label-md hover:brightness-110 transition-all active:scale-95 cursor-pointer">
+                Enviar Manuscrito
+            </button>
+</div>
+</nav>
+<main class="pt-32 pb-20 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<!-- Header Section -->
+<header class="mb-12">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+<div>
+<nav class="flex items-center gap-2 text-on-surface-variant mb-4">
+<span class="font-label-sm text-label-sm">CONVENCIÓN 2024</span>
+<span class="material-symbols-outlined text-sm">chevron_right</span>
+<span class="font-label-sm text-label-sm text-primary">REGISTRO</span>
+</nav>
+<h1 class="font-display-lg text-display-lg text-primary mb-4">Registro Académico</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+                        Únase a la comunidad científica líder en ciencias médicas. Complete sus datos para asegurar su participación como ponente o delegado en la Convención Anual de la Facultad Julio Trigo López.
+                    </p>
+</div>
+<div class="flex items-center gap-4 bg-surface-container-low p-4 rounded-xl border border-outline-variant">
+<span class="material-symbols-outlined text-secondary" data-icon="verified_user">verified_user</span>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">INSCRIPCIÓN SEGURA</p>
+<p class="font-body-md text-body-md font-semibold text-primary">Portal Institucional</p>
+</div>
+</div>
+</div>
+</header>
+<!-- Registration Layout -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+<!-- Main Form Column -->
+<div class="lg:col-span-8 space-y-gutter">
+<section class="bg-surface-container-lowest p-8 rounded-xl border border-outline-variant shadow-sm">
+<form class="space-y-10">
+<!-- Personal Information -->
+<div>
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-primary" data-icon="person">person</span>
+<h2 class="font-headline-lg text-headline-lg text-primary">Datos Personales</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-on-surface">Nombre Completo</label>
+<input class="w-full bg-white border border-outline-variant rounded-lg p-3 font-body-md form-input-focus transition-all" placeholder="Dr. Jane Doe" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-on-surface">Correo Institucional</label>
+<input class="w-full bg-white border border-outline-variant rounded-lg p-3 font-body-md form-input-focus transition-all" placeholder="jane.doe@fcmjt.sld.cu" type="email"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-on-surface">Móvil / Número de Contacto</label>
+<input class="w-full bg-white border border-outline-variant rounded-lg p-3 font-body-md form-input-focus transition-all" placeholder="+53 (XXX) XXX-XXXX" type="tel"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-on-surface">Documento de Identidad (ID/Pasaporte)</label>
+<input class="w-full bg-white border border-outline-variant rounded-lg p-3 font-body-md form-input-focus transition-all" placeholder="Ingrese número de identidad" type="text"/>
+</div>
+</div>
+</div>
+<!-- Professional Affiliation -->
+<div>
+<div class="flex items-center gap-3 mb-6 pt-6 border-t border-outline-variant">
+<span class="material-symbols-outlined text-primary" data-icon="school">school</span>
+<h2 class="font-headline-lg text-headline-lg text-primary">Afiliación Profesional</h2>
+</div>
+<div class="space-y-6">
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-on-surface">Institución Primaria</label>
+<input class="w-full bg-white border border-outline-variant rounded-lg p-3 font-body-md form-input-focus transition-all" placeholder="Universidad, Hospital o Centro de Investigación" type="text"/>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-on-surface">Departamento / Facultad</label>
+<input class="w-full bg-white border border-outline-variant rounded-lg p-3 font-body-md form-input-focus transition-all" placeholder="ej. Investigación Clínica" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-on-surface">Título Académico</label>
+<select class="w-full bg-white border border-outline-variant rounded-lg p-3 font-body-md form-input-focus transition-all appearance-none cursor-pointer">
+<option>Profesor / Facultad</option>
+<option>Investigador Senior</option>
+<option>Residente Clínico</option>
+<option>Estudiante de Medicina</option>
+<option>Profesional Externo</option>
+</select>
+</div>
+</div>
+</div>
+</div>
+<!-- Attendance Category -->
+<div>
+<div class="flex items-center gap-3 mb-6 pt-6 border-t border-outline-variant">
+<span class="material-symbols-outlined text-primary" data-icon="category">category</span>
+<h2 class="font-headline-lg text-headline-lg text-primary">Categoría de Asistencia</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<label class="relative flex p-4 cursor-pointer rounded-xl border-2 border-outline-variant hover:border-primary transition-all has-[:checked]:border-primary has-[:checked]:bg-primary-fixed/20">
+<input checked="" class="sr-only" name="category" type="radio"/>
+<div class="flex flex-col">
+<span class="font-title-md text-title-md text-primary mb-1">Ponente / Presentador</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Incluye la presentación de resúmenes o manuscritos completos.</span>
+</div>
+<span class="material-symbols-outlined absolute top-4 right-4 text-primary" data-icon="record_voice_over">record_voice_over</span>
+</label>
+<label class="relative flex p-4 cursor-pointer rounded-xl border-2 border-outline-variant hover:border-primary transition-all has-[:checked]:border-primary has-[:checked]:bg-primary-fixed/20">
+<input class="sr-only" name="category" type="radio"/>
+<div class="flex flex-col">
+<span class="font-title-md text-title-md text-primary mb-1">Participante Estándar</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Asistencia general a todos los paneles y sesiones magistrales.</span>
+</div>
+<span class="material-symbols-outlined absolute top-4 right-4 text-on-surface-variant" data-icon="group">group</span>
+</label>
+</div>
+</div>
+<!-- Specialized Upload -->
+<div class="pt-6 border-t border-outline-variant">
+<label class="font-label-md text-label-md text-on-surface mb-3 block">Credencial Profesional (PDF)</label>
+<div class="border-2 border-dashed border-secondary rounded-xl p-10 bg-secondary-container/5 flex flex-col items-center justify-center text-center space-y-4 cursor-pointer hover:bg-secondary-container/10 transition-colors">
+<span class="material-symbols-outlined text-4xl text-secondary" data-icon="cloud_upload">cloud_upload</span>
+<div>
+<p class="font-title-md text-title-md text-primary">Haga clic o arrastre para subir credencial</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-1">PDF, JPG o PNG (Máx 5MB)</p>
+</div>
+<div class="w-48 h-1 bg-outline-variant rounded-full overflow-hidden">
+<div class="h-full bg-primary w-1/3"></div>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-end pt-8">
+<button class="bg-primary text-on-primary px-10 py-4 rounded-lg font-title-md text-title-md shadow-md hover:bg-primary-container transition-all active:scale-95" type="submit">
+                                Completar Registro
+                            </button>
+</div>
+</form>
+</section>
+</div>
+<!-- Sidebar Column -->
+<aside class="lg:col-span-4 space-y-6">
+<!-- Info Card -->
+<div class="bg-tertiary text-on-tertiary p-6 rounded-xl space-y-4">
+<h3 class="font-title-md text-title-md text-secondary">Cronograma de la Convención</h3>
+<ul class="space-y-4">
+<li class="flex gap-4">
+<div class="flex flex-col items-center">
+<div class="w-3 h-3 rounded-full bg-secondary"></div>
+<div class="w-0.5 h-full bg-on-tertiary/20"></div>
+</div>
+<div>
+<p class="font-label-md text-label-md font-bold">Apertura de Registros</p>
+<p class="font-body-md text-body-md text-on-tertiary/70">1 de octubre de 2024</p>
+</div>
+</li>
+<li class="flex gap-4">
+<div class="flex flex-col items-center">
+<div class="w-3 h-3 rounded-full bg-on-tertiary/40"></div>
+<div class="w-0.5 h-full bg-on-tertiary/20"></div>
+</div>
+<div>
+<p class="font-label-md text-label-md font-bold">Cierre de Manuscritos</p>
+<p class="font-body-md text-body-md text-on-tertiary/70">15 de noviembre de 2024</p>
+</div>
+</li>
+<li class="flex gap-4">
+<div class="flex flex-col items-center">
+<div class="w-3 h-3 rounded-full bg-on-tertiary/40"></div>
+</div>
+<div>
+<p class="font-label-md text-label-md font-bold">Inicio del Evento</p>
+<p class="font-body-md text-body-md text-on-tertiary/70">5 de diciembre de 2024</p>
+</div>
+</li>
+</ul>
+</div>
+<!-- Faculty Image -->
+<div class="relative rounded-xl overflow-hidden aspect-video shadow-sm">
+<img alt="Centro de Investigación Médica" class="w-full h-full object-cover" data-alt="A professional medical research environment with high-end scientific equipment and clean architectural lines. The lighting is bright and clinical, emphasizing a corporate light-mode aesthetic with a palette of deep blues and ivory whites. Professional researchers in white coats are seen working in a focused, high-authority academic atmosphere that feels permanent and institutional." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBFITfbov7I5wS3ecMb683FHwaD-pZNwFIXvAuHpLl0ZTa3LvPX__XA2R7juP1P-qNaFDKAZENGl6btXB85ExaFr_DQ4eIg6HYfPK9RIJLQsN1WSQTB43jWtI3lhT65M7GsOxpHW6Mg85itqAmYcHb6sHx4bWHjhqRfCAI5ggK24xMGljRhGbjLYrx7I1ee1FoRlX-MZHfH7cE6N9CplP_ktCnc1olY63txshZTTGRqXq8BIj2tPOQbgO5QpVILgvXrl5h76NOJtdI"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent flex items-end p-6">
+<p class="font-label-md text-label-md text-white">Campus Clínico Julio Trigo López</p>
+</div>
+</div>
+<!-- Support Card -->
+<div class="bg-surface-container-high p-6 rounded-xl border border-outline-variant border-l-4 border-l-primary">
+<h3 class="font-title-md text-title-md text-primary mb-2">¿Necesita Ayuda?</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">Nuestra oficina administrativa está lista para ayudarle con visas internacionales o cartas de invitación institucional.</p>
+<a class="text-primary font-label-md text-label-md flex items-center gap-1 hover:underline" href="#">
+                        Contactar Soporte
+                        <span class="material-symbols-outlined text-sm" data-icon="open_in_new">open_in_new</span>
+</a>
+</div>
+</aside>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full mt-auto bg-tertiary dark:bg-tertiary-container text-on-tertiary dark:text-on-tertiary-container">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter px-margin-desktop py-12 max-w-container-max mx-auto">
+<div class="space-y-4">
+<div class="font-title-md text-title-md text-secondary">Facultad Julio Trigo</div>
+<p class="font-label-md text-label-md text-on-tertiary/80 leading-relaxed">
+                    Excelencia en educación médica y rigor científico en el corazón de La Habana. Formando a la próxima generación de líderes de la salud.
+                </p>
+</div>
+<div class="space-y-4">
+<h4 class="font-label-md text-label-md font-bold uppercase tracking-wider text-on-tertiary/50">Enlaces Rápidos</h4>
+<ul class="space-y-2">
+<li><a class="font-label-md text-label-md text-on-tertiary/80 hover:text-on-tertiary hover:underline decoration-secondary transition-all" href="#">Regulaciones Académicas</a></li>
+<li><a class="font-label-md text-label-md text-on-tertiary/80 hover:text-on-tertiary hover:underline decoration-secondary transition-all" href="#">Política de Privacidad</a></li>
+<li><a class="font-label-md text-label-md text-on-tertiary/80 hover:text-on-tertiary hover:underline decoration-secondary transition-all" href="#">Soporte Técnico</a></li>
+<li><a class="font-label-md text-label-md text-on-tertiary/80 hover:text-on-tertiary hover:underline decoration-secondary transition-all" href="#">Repositorio Universitario</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<h4 class="font-label-md text-label-md font-bold uppercase tracking-wider text-on-tertiary/50">Conectar</h4>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-on-tertiary/10 flex items-center justify-center hover:bg-secondary transition-colors" href="#">
+<span class="material-symbols-outlined">share</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-on-tertiary/10 flex items-center justify-center hover:bg-secondary transition-colors" href="#">
+<span class="material-symbols-outlined">mail</span>
+</a>
+</div>
+</div>
+<div class="space-y-4">
+<h4 class="font-label-md text-label-md font-bold uppercase tracking-wider text-on-tertiary/50">Ubicación</h4>
+<p class="font-label-md text-label-md text-on-tertiary/80 leading-relaxed">
+                    Arroyo Naranjo, La Habana,<br/>Cuba. CP 10900
+                </p>
+</div>
+</div>
+<div class="border-t border-on-tertiary/10 py-6 px-margin-desktop max-w-container-max mx-auto text-center">
+<p class="font-label-md text-label-md text-on-tertiary/60">© 2024 Facultad de Ciencias Médicas Julio Trigo López. Todos los derechos reservados.</p>
+</div>
+</footer>
+</body></html>
